@@ -1,0 +1,29 @@
+/* File: xs-showroom/assets/css/xs-admin.css */
+.xs-admin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 24px}
+.xs-admin-grid .form-field{margin:8px 0!important;padding:0!important;float:none!important;width:auto!important}
+.xs-admin-grid .form-field label{display:block;float:none!important;margin:0 0 4px!important;width:auto!important}
+.xs-admin-grid input[type=text],.xs-admin-grid input[type=number],.xs-admin-grid select{width:100%}
+.xs-insp-table td{padding:6px 8px}
+.xs-insp-remove{font-size:20px;line-height:1;cursor:pointer;color:#b32d2e}
+
+/* Giai đoạn 2 */
+.xs-admin-filters{margin:12px 0;display:flex;gap:8px}
+.xs-row-actions{white-space:nowrap}
+.xs-week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:12px}
+.xs-week__day{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:8px;min-height:120px}
+.xs-week__day h3{margin:0 0 6px;font-size:13px}
+.xs-week__item{font-size:12px;padding:4px 6px;margin-bottom:4px;border-radius:4px;background:#f0f6fc}
+.xs-week__item.is-cancelled{opacity:.5;text-decoration:line-through}
+.xs-badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#f0f0f1;font-size:11px}
+.xs-badge-count{display:inline-block;min-width:18px;padding:0 5px;margin-left:6px;border-radius:999px;background:#d63638;color:#fff;font-size:11px;text-align:center}
+.xs-admin-chat{display:grid;grid-template-columns:240px 1fr;gap:16px;margin-top:12px}
+.xs-admin-chat__threads{list-style:none;margin:0;padding:0;background:#fff;border:1px solid #dcdcde;border-radius:6px;max-height:640px;overflow-y:auto}
+.xs-admin-chat__threads li a{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid #f0f0f1;color:#1d2327;text-decoration:none}
+.xs-admin-chat__threads li.is-active a{background:#f0f6fc;font-weight:600}
+.xs-admin-chat__panel .xs-chat{height:640px;max-height:none}
+
+/* Giai đoạn 3 */
+.xs-buyback-card{display:flex;gap:16px;padding:14px;margin-bottom:12px;background:#fff;border:1px solid #dcdcde;border-radius:6px}
+.xs-buyback-card__main{flex:1}
+.xs-buyback-card__photos{display:flex;flex-wrap:wrap;gap:6px;max-width:220px}
+.xs-buyback-card__photos img{width:64px;height:64px;object-fit:cover;border-radius:4px}
